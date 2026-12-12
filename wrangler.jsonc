@@ -1,0 +1,8 @@
+// Configuración de Cloudflare Workers: publica la web estática tal cual (sin build).
+{
+  "name": "manuelmachado",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
